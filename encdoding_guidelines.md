@@ -8,7 +8,7 @@ Example:
 
 ### `<head>` with child `<stage>`
 
-```
+```xml
 <div type="scene" n="Scene 2" xml:id="acs0000002-01-i001-1.2">
   <index indexName="nav"/>
   <head rendition="#center">
