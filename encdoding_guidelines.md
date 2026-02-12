@@ -24,3 +24,7 @@ Example:
 </div>
 
 ```
+---
+## Adding notes on people, places, organizations, and events
+
+### Adding a `<person>` entry
