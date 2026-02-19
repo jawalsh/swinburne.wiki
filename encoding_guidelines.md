@@ -57,6 +57,7 @@ For persons who would obviously be familiar to the reader, `corresp="#unfamiliar
 ```xml
 <persName ref="#shakespeare">William Shakespeare</persName>
 ```
+Examples of obviously familiar persons include Shakespeare, Homer, and Jesus.  
 &nbsp;
 
 For persons with multiple or alternate names:  
