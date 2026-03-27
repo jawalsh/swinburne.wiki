@@ -49,7 +49,13 @@ Example:
 ```
 &nbsp;
 
-In the corresponding Swinburne text, entries are invoked as follows:  
+`<note>` and `<bibl>` entries for `meta-listPerson.xml`:  
+Each `<person>` entry (as well as `<place>`, `<org>`, and `<event>` entry) should contain a `<note>` tag with a brief, one- to three-sentence description of that person (or other entity) and a `<bibl>` tag with a nested hyperlink to a Wikipedia article about that person. The `<note>` text is summarized from relevant information from the Wikipedia article.  
+For mythological figures who are more obscure and lack a Wikipedia entry, use [William Smith's *A Dictionary of Greek and Roman biography and mythology*, hosted through Tufts University's Perseus Digital Library.](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3atext%3a1999.04.0104)
+
+&nbsp;
+
+Once entries have been added to `meta-listPerson.xml`, they are invoked in the Swinburne text as follows:  
 ```xml
 <persName ref="#mazzini" corresp="#unfamiliar">Mazzini</persName>
 ```
@@ -300,3 +306,14 @@ Dates, for events, are stated as attributes within the `<event>` tag:
 ```
 For further discussion on dates, see the TEI Guidelines: Names, Dates, People, and Places [(Section 14.4.3)](https://tei-c.org/release/doc/tei-p5-doc/en/html/ND.html#NDDATEISO)
 
+&nbsp;
+
+## Page Breaks:
+For page breaks in the original Swinburne text that split a word in half, encode the page break immediately after that word (and any following punctuation).  
+For example, in *Essays and Studies*, "Victor Hugo: L'Année Terrible," page 43:
+![page-break-example.png](assets/img/page-break-example.png)
+This is encoded as:
+```xml
+nor does it detract<pb n="43"/> from the sovereign greatness
+```
+Whatever immediately follows the page break will mark the start of the next page. When in doubt about where to encode the page break, ask yourself: would this make sense as the start of a new page?
