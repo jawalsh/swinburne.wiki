@@ -18,7 +18,7 @@ For each resulting item:
     - If the item is tagged as `<eventName>`, search for it in `meta-listEvent.xml`.  
     Once again, a simple `ctrl + f` for the name should do the trick. Keep in mind that names may have different spellings, `xml:id`s may be different from what is spelled or given in the Swinburne text, and persons may be listed by first or last name. Sometimes, you may have to do multiple searches to be certain that an entity is not in the list.  
 - For items that already have entries in `meta-listPerson`, `meta-listPlace`, `meta-listOrg`, and `meta-listEvent`, proceed to ["Adding `ref` attributes to `person`, `place,` `org,` and `event` attributes."](#adding-ref-attributes-to-person-place-org-and-event-entities). 
-- For items that do not have existing entries, you will need to create an entry. I do this by using the Wikipedia entry for that person, place, or thing. See `encoding_guidelines.md` for more detailed instructions.  
+- For items that do not have existing entries, you will need to create an entry. I do this by using the Wikipedia entry for that person, place, or thing. See [`encoding_guidelines.md`](encoding_guidelines.md) for more detailed instructions.  
     - Once you have created an entry, you may proceed to ["Adding `ref` attributes to `person`, `place,` `org,` and `event` attributes."](#adding-ref-attributes-to-person-place-org-and-event-entities).  
     - Personally, I prefer to add all of the entries for a particular Swinburne essay *before* going through and adding the `ref` attributes (I find it simpler), but strictly speaking you can do this in whatever order makes sense to you. 
 
