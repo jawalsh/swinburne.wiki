@@ -50,7 +50,7 @@ Example:
 &nbsp;
 
 `<note>` and `<bibl>` entries for `meta-listPerson.xml`:  
-Each `<person>` entry (as well as `<place>`, `<org>`, and `<event>` entry) should contain a `<note>` tag with a brief, one- to three-sentence description of that person (or other entity) and a `<bibl>` tag with a nested hyperlink to a Wikipedia article about that person. The `<note>` text is summarized from relevant information from the Wikipedia article.  
+Each `<person>` entry (as well as `<place>`, `<org>`, and `<event>` entry) should contain a `<note>` tag with a brief, one- to three-sentence description of that person (or other entity) and a `<bibl>` tag with a nested hyperlink to a Wikipedia article about that person. The `<note>` text contains a one- to two-sentence summary of relevant information from the Wikipedia article.  
 For mythological figures who are more obscure and lack a Wikipedia entry, use [William Smith's *A Dictionary of Greek and Roman biography and mythology*, hosted through Tufts University's Perseus Digital Library.](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3atext%3a1999.04.0104)
 
 &nbsp;
