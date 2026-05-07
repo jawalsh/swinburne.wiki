@@ -317,3 +317,67 @@ This is encoded as:
 nor does it detract<pb n="43"/> from the sovereign greatness
 ```
 Whatever immediately follows the page break will mark the start of the next page. When in doubt about where to encode the page break, ask yourself: would this make sense as the start of a new page?
+
+&nbsp; 
+
+## A Note on Possessives:
+In the Swinburne text, possessives need to be *inside* of tags, as follows:
+```xml
+<persName ref="#dante" corresp="#unfamiliar">Dante's</persName>
+```
+Possessives should NOT be outside of tags-- this will cause the pop-up button to appear in-between the name and the apostrophe:
+```xml
+<persName ref="#dante" corresp="#unfamiliar">Dante</persName>'s
+```
+Correct these in the Swinburne text when you see them. 
+
+&nbsp;
+
+## Miscellaneous Questions and Answers:
+Questions that I asked Dr. Walsh, and which he answered, over the course of the academic year. 
+
+- The pop-up for Cleopatra in [Victor Hugo: L'Homme Qui Rit](https://biblicon.org/swinburne/acs0000513-01-i001.html) contains no text. I noticed that this entry, and other `<person>` entries nearby it, contain the following instead of `<birth>`, `<death>`, and `<note ana="#description">`:
+```xml
+<person xml:id="cleopatra" ana="#person">
+   <persName>Cleopatra</persName>
+   <ptr target="document:toltrist00#persName_115"/>
+</person>
+```
+How should this be addressed? 
+   - Answered 3/26/26: go ahead and fill out the entries for these entities as you encounter them.
+      - Can remove links to pantheon and to other documents. 
+      - Use Wikipedia, and if can't find files there, use Perseus Digital Library (Tufts)
+- If I see names that are untagged in the Swinburne text, should I add tags? (i.e., Shakespeare, Balzac in the Shelley text p.221)
+   - Answered 1/29/26: Where important, do this, but it's not necessarily worth it to add tags for everyone.  
+- If a place is considered a `geog`, but entered into `listPlace` as a `place`: should I change the tags in the Swinburne text to `geogName` instead of `placeName`? For example: Euganean Hills.
+   - Answered 1/9/26: Yes, these should be changed to `geogName` in the Swinburne TEI text.  
+- How to treat special characters? i.e. François Rabelais
+   - Answered 1/29/26: if you can paste it in, then you're good to go!
+- I haven't been scrupulous about tagging `persName` or `placeName` instances within the `<note ana="#description">` section of my entries. Should I be doing this?  
+   - Answered 1/29/26: text for the pop-ups doesn't need to be as detailed. Only do tagging/encoding for things that affect formatting, like adding a new paragraph or title rendering. 
+- What is the `@ana` for `org` elements in `listOrg`? `org` entries at the beginning of `listOrg` contain these. 
+   - Answered 12/12/25: you can ignore these, and ignore `ana="#person"` and `ana="#place"` and `ana="#geog"` because they are redundant. No need to add these to your entries. 
+- For assigning an `xml:id`: should I be using cultural spelling? spelling in text? most common spelling?
+   - Use the [Getty Thesaurus of Geographic Names](https://www.getty.edu/research/tools/vocabularies/tgn/index.html) for place names.
+   - Use [LCNAF](https://authorities.loc.gov/) (select "Name Authority Headings" and "Term contains all" in the drop-down) for person names.
+- In situations where Swinburne references literary characters who were also historical persons (i.e., Antony or King John from Shakespeare's historical plays), should the `<note ana="#description">` prioritize the historical or the literary? I've been trying to do both to the best of my ability. 
+   - Answered 10/17/25: Keep trying to do both. 
+- Can I delete duplicate gloss tags? I.e., once Shelley has been glossed for the first time within an essay, can I get rid of tags after that?
+   - Answered 1/22/26: leave for all instances. DO NOT DELETE.  
+- Can I delete gloss tags from the source code (i.e., `acs0000513-01-i006.xml`) for things like "Spain" or "England" that I judge don't need a gloss? 
+   - Answered 1/22/26: delete `corresp="#unfamiliar` but keep `placeName` tag.  
+   - 1/22/26: get rid of `corresp="#unfamiliar"` for Shakespeare, Homer, Jesus
+- Should I be marking phrases in other languages? (see: `xml:id="bayard"` and `xml:id="tintoretto`) If so, how?
+   - Answered 10/24/25: use [ISO 2-letter language codes](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes)
+   - Answered 1/29/26: apply tags that are formatting specific, which includes the `foreign` tag
+- How to address grammatical errors in Matthew Arnold text:
+   - Answered 12/3/25: check against the Essays and Studies pdf first. If they are true to the original, they should be encoded as follows: 
+   ```xml
+   <choice>
+      <sic>[mistake]</sic>
+      <corr>[correction]</corr>
+   </choice>
+   ```
+   If not, correct them. 
+   
+
